@@ -1,6 +1,6 @@
 <?php
 use App\Http\Controllers\ProdukController;
-use Illuminate\Support\Facades\Route;
+// use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
@@ -108,3 +108,10 @@ Route::get('/matakuliah', [MataKuliahController::class, 'index'])->name('matakul
 Route::get('/matakuliah/create', [MataKuliahController::class, 'create'])->name('matakuliah.create');
 Route::post('/matakuliah', [MataKuliahController::class, 'store'])->name('matakuliah.store');
 Route::get('/matakuliah/{id}', [MataKuliahController::class, 'show'])->name('matakuliah.show');
+
+use App\Http\Controllers\BeritaController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/berita', [BeritaController::class, 'index'])->name('berita.index');
+Route::get('/berita/create', [BeritaController::class, 'create'])->name('berita.create');
+Route::post('/berita', [BeritaController::class, 'store'])->name('berita.store');
