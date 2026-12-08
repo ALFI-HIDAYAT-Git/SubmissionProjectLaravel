@@ -5,6 +5,7 @@ use App\Http\Controllers\ProductController;
 use App\Http\Controllers\JurusanController;
 use App\Http\Controllers\MataKuliahController;
 use App\Http\Controllers\BeritaController;
+use App\Http\Controllers\PeminjamanController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -117,4 +118,11 @@ Route::get('/berita/create', [BeritaController::class, 'create'])->name('berita.
 Route::post('/berita', [BeritaController::class, 'store'])->name('berita.store');
 
 
-
+Route::get('/', fn() => redirect('/inner'));
+Route::controller(PeminjamanController::class)->group(function () {
+    Route::get('/inner', 'inner');
+    Route::get('/left', 'left');
+    Route::get('/relasi', 'relasi');
+    Route::get('/aktif', 'aktif');
+    Route::get('/jumlah', 'jumlah');
+});
