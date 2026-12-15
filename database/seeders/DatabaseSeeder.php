@@ -64,15 +64,4 @@ class DatabaseSeeder extends Seeder
         ]);
     }
 }
-// ```[cite: 2]
 
-// ### Perintah Menjalankan di Terminal
-// Setelah menyimpan file di atas, jalankan perintah berikut di folder proyek:
-
-// ```bash
-// php artisan migrate:fresh --seed
-// ```[cite: 2]
-
-// *(Pastikan nama tabel pada migrasi, model `Anggota`/`Buku`/`Peminjaman`, dan query di `PeminjamanController` sudah seragam—misalnya memakai `anggota`, `buku`, dan `peminjaman` seperti pada modul, atau `anggotas`, `bukus`, dan `peminjamen` sesuai migrasi yang Anda buat sebelumnya)*[cite: 2].
-
-// Jika setelah menjalankan perintah ini data di `/inner` masih belum tampil atau muncul error lain, beri tahu saja beserta pesan error atau isi `PeminjamanController.php` Anda.
