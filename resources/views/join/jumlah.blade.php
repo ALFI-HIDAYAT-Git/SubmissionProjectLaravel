@@ -15,7 +15,7 @@
             <tr>
                 <td>{{ $loop->iteration }}</td>
                 <td>{{ $row->nama }}</td>
-                <td>{{ $row->jumlah_peminjaman }}</td>
+                <td>{{ $row->peminjaman_count }}</td>
             </tr>
         @endforeach
     </tbody>

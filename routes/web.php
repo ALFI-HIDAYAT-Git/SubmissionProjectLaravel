@@ -6,6 +6,7 @@ use App\Http\Controllers\JurusanController;
 use App\Http\Controllers\MataKuliahController;
 use App\Http\Controllers\BeritaController;
 use App\Http\Controllers\PeminjamanController;
+use App\Http\Controllers\PenjualanController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -126,3 +127,6 @@ Route::controller(PeminjamanController::class)->group(function () {
     Route::get('/aktif', 'aktif');
     Route::get('/jumlah', 'jumlah');
 });
+
+
+Route::get('/Apipenjualan', [PenjualanController::class, 'listData']);
